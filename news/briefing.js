@@ -40,6 +40,11 @@
     try { const url = new URL(raw); return ['https:', 'http:'].includes(url.protocol) ? url.href : null; }
     catch (_) { return null; }
   }
+  function editorialSource(raw) {
+    const url = validUrl(raw);
+    if (!url) return false;
+    return !/(^|\.)(x\.com|twitter\.com|fosstodon\.org|mastodon\.social)$/i.test(new URL(url).hostname);
+  }
   const hn = id => 'https://news.ycombinator.com/item?id=' + encodeURIComponent(id);
   function domain(url) { try { return new URL(url).hostname.replace(/^www\./, ''); } catch (_) { return 'Source'; } }
   async function share(story) {
@@ -121,7 +126,7 @@
         const response = await fetch('https://hn.algolia.com/api/v1/search?' + params);
         if (!response.ok) throw new Error('Feed unavailable');
         const data = await response.json();
-        return { topic, hits: (data.hits || []).filter(h => h.title && topic.match.test(h.title) && validUrl(h.url) && !/security|vulnerab|exploit|malware|breach|password|cyber|stealer|backdoor/i.test(h.title)).sort((a,b) => (b.points || 0) - (a.points || 0)) };
+        return { topic, hits: (data.hits || []).filter(h => h.title && topic.match.test(h.title) && editorialSource(h.url) && !/security|vulnerab|exploit|malware|breach|password|cyber|stealer|backdoor/i.test(h.title)).sort((a,b) => (b.points || 0) - (a.points || 0)) };
       }));
       const used = new Set(); const candidates = [];
       for (const {topic, hits} of groups) for (const h of hits) {
@@ -129,7 +134,8 @@
         used.add(h.objectID);
         candidates.push({ id: h.objectID, title: h.title, url: validUrl(h.url), topic: topic.name, note: topic.note, points: h.points, comments: h.num_comments, time: h.created_at_i });
       }
-      candidates.sort((a,b) => (b.points || 0) - (a.points || 0));
+      const recentCutoff = Math.floor(Date.now() / 1000) - 24 * 3600;
+      candidates.sort((a,b) => Number(b.time >= recentCutoff) - Number(a.time >= recentCutoff) || (b.points || 0) - (a.points || 0));
       const stories = []; const counts = {};
       for (const candidate of candidates) {
         if ((counts[candidate.topic] || 0) >= 2) continue;
@@ -139,7 +145,7 @@
       if (stories.length < 5) throw new Error('Not enough matching stories');
       state.stories = stories;
       $('edition-date').textContent = new Intl.DateTimeFormat(undefined, { dateStyle: 'long' }).format(new Date());
-      $('feed-status').textContent = 'Live · past 48 hours';
+      $('feed-status').textContent = stories.every(s => s.time >= recentCutoff) ? 'Live · past 24 hours' : 'Live · includes stories from past 48 hours';
       renderStories();
     } catch (_) {
       $('feed-status').textContent = 'Live feed unavailable · showing saved edition';
