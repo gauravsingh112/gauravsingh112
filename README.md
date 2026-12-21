@@ -2,6 +2,7 @@
   <img src="./profile-banner.svg" alt="Gaurav Singh — Full Stack Engineer. MERN, enterprise systems and AI automation." width="100%">
   <p>
     <a href="https://www.linkedin.com/in/gaurav-singh-035276264/">LinkedIn</a> ·
+    <a href="https://x.com/_iamgsr_">X</a> ·
     <a href="mailto:gauravsr1901@gmail.com">Email</a> ·
     <a href="https://github.com/gauravsingh112?tab=repositories">Explore repositories</a>
   </p>
@@ -65,4 +66,4 @@ I pay attention to data models, API contracts, maintainable components, deployme
 
 Open to conversations about **full-stack engineering, backend systems, product engineering and industrial automation**.
 
-[LinkedIn](https://www.linkedin.com/in/gaurav-singh-035276264/) · [Email](mailto:gauravsr1901@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/gaurav-singh-035276264/) · [X](https://x.com/_iamgsr_) · [Email](mailto:gauravsr1901@gmail.com)
