@@ -47,6 +47,11 @@ select,textarea {background:var(--input)}
 .footer-inner p {margin:4px 0}
 .social-links a {border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:var(--panel)}
 .social-links a:hover {border-color:var(--accent);text-decoration:none}
+.message-starters {display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.message-starters button[aria-pressed="true"] {border-color:var(--accent);color:var(--accent)}
+.feedback textarea {min-height:125px}
+.discussion input[type="email"] {width:100%;border:1px solid var(--line);border-radius:10px;background:var(--input);color:var(--text);padding:10px;font:inherit}
+.discussion form button {margin-top:8px}
 .social-links a {display:inline-flex;align-items:center;gap:7px}
 .brand-mark {display:block;flex:none;background:#fff;border-radius:4px;object-fit:contain}
 .brand-mark.round {border-radius:50%;padding:3px}

@@ -34,17 +34,42 @@
     </section>
     <section class="discussion" aria-labelledby="discussion-heading">
       <div class="section-title"><div><span class="kicker">02 / COMMUNITY</span><h2 id="discussion-heading">Discussion desk</h2></div></div>
-      <p class="muted">Choose a story to add a note on this device. For a shared conversation, open its Hacker News discussion.</p>
+      <p class="muted">Choose a story and send your comment to Gaurav, or save a private note on this device.</p>
       <label for="story-select">Story</label>
       <select id="story-select"></select>
       <div id="comments" class="comments"></div>
-      <form id="comment-form">
+      <form id="comment-form" action="https://formsubmit.co/gauravsr1901@gmail.com" method="post">
+        <input type="hidden" name="_subject" value="Developer Desk story comment">
+        <input type="hidden" name="_next" value="https://gauravsingh112.github.io/gauravsingh112/news/">
+        <input type="hidden" id="email-story" name="story">
         <label for="comment-input">Your note</label>
-        <textarea id="comment-input" maxlength="500" required placeholder="Add a practical observation or question…"></textarea>
-        <button type="submit" class="primary">Save note on this device</button>
+        <textarea id="comment-input" name="comment" maxlength="500" required placeholder="Add a practical observation or question…"></textarea>
+        <label for="comment-email">Your email (optional, for a reply)</label>
+        <input id="comment-email" name="email" type="email" placeholder="you@example.com">
+        <button type="submit" class="primary">Send comment to Gaurav ↗</button>
+        <button type="button" id="save-note">Save on this device</button>
         <a id="shared-discussion" target="_blank" rel="noopener noreferrer">Join shared discussion ↗</a>
       </form>
-      <p class="fine">Example comments are prompts written for this reader. Your saved notes and likes stay in this browser.</p>
+      <p class="fine">Sent comments go to Gaurav through <a href="https://formsubmit.co/" target="_blank" rel="noopener noreferrer">FormSubmit</a>. Saved notes and likes stay in this browser. Shared discussion is available on Hacker News.</p>
+    </section>
+    <section class="discussion feedback" aria-labelledby="feedback-heading">
+      <div class="section-title"><div><span class="kicker">03 / CONNECT</span><h2 id="feedback-heading">Send Gaurav a note</h2></div></div>
+      <p class="muted">Enjoyed the Developer Desk or have an idea? Pick a starting point and make it your own.</p>
+      <div class="message-starters" aria-label="Message starters">
+        <button type="button" data-message="appreciation">Appreciation</button>
+        <button type="button" data-message="collaboration">Collaboration</button>
+        <button type="button" data-message="feedback">Suggestion</button>
+      </div>
+      <form id="feedback-form" action="https://formsubmit.co/gauravsr1901@gmail.com" method="post">
+        <input type="hidden" name="_subject" value="Developer Desk feedback">
+        <input type="hidden" name="_next" value="https://gauravsingh112.github.io/gauravsingh112/news/">
+        <label for="feedback-message">Your message</label>
+        <textarea id="feedback-message" name="message" maxlength="1500" required>Hi Gaurav, I enjoyed exploring your Developer Desk. I especially liked the way you bring engineering stories together. Thanks for sharing your work!</textarea>
+        <label for="feedback-email">Your email (optional, for a reply)</label>
+        <input id="feedback-email" name="email" type="email" placeholder="you@example.com">
+        <button type="submit" class="primary">Send note to Gaurav ↗</button>
+      </form>
+      <p class="fine">Your message is sent to Gaurav through FormSubmit.</p>
     </section>
   </main>
   <footer>
