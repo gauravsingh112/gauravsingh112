@@ -1,92 +1,95 @@
 <div align="center">
-  <img src="./profile-banner.svg" alt="Gaurav Singh · Software Engineer" width="100%">
+  <img src="./profile-banner.svg" alt="Gaurav Singh — Full Stack Engineer. MERN, enterprise systems and AI automation." width="100%">
   <p>
     <a href="https://www.linkedin.com/in/gaurav-singh-035276264/">LinkedIn</a> ·
-    <a href="mailto:gauaravsr1901@gmail.com">Email</a> ·
-    <a href="https://github.com/gauravsingh112?tab=repositories">Repositories</a>
+    <a href="mailto:gauravsr1901@gmail.com">Email</a> ·
+    <a href="https://github.com/gauravsingh112?tab=repositories">Explore repositories</a>
   </p>
 </div>
 
 ## About me
 
-I'm **Gaurav Singh**, a software engineer building enterprise applications, AI-assisted automation and industrial software.
+I'm **Gaurav Singh**, a Full Stack Engineer building production applications for enterprise operations, industrial automation and customer-facing products.
 
-My work spans the full delivery cycle, from understanding operational workflows and designing APIs to shipping applications, monitoring production behaviour and improving adoption. I enjoy connecting practical business needs with clean architecture and reliable software.
+I work across React interfaces, Node.js services, REST APIs and data platforms. I enjoy taking a problem from initial workflow discovery through architecture, implementation, deployment and feedback from real users.
 
-I work across the **MERN stack**, SQL, Docker and Google Cloud, with a growing focus on AI automation and systems design.
+My recent work includes multi-department platforms, AI-enabled weighbridges, live industrial dashboards and fleet tracking. I also build independent full-stack products and interactive learning resources.
 
-## Selected impact
+## Impact at a glance
 
-| Area | Work shipped |
+| **5** | **1,000+** | **6** | **40%** |
+| :---: | :---: | :---: | :---: |
+| Enterprise apps launched | Daily active users | AI weighbridges deployed | Faster weighing cycles |
+
+| **2,400+** | **300+** |
+| :---: | :---: |
+| Live industrial data tags integrated | Vehicles tracked |
+
+## Technical toolkit
+
+| Layer | Technologies |
 | --- | --- |
-| AI automation | **6** AI-based unmanned systems in production, reducing processing time by **40%** |
-| Enterprise platforms | **5** internal platforms built from scratch, serving **1,000+** daily active users |
-| Industrial analytics | Real-time pipeline ingesting **2,400+** industrial control tags into live dashboards |
-| Fleet operations | GPS tracking for **300+** vehicles with deviation and quantity variance alerts |
+| Frontend | React.js · JavaScript · HTML5 · CSS3 · Bootstrap · Material UI · Framer Motion |
+| Backend | Node.js · Express.js · REST APIs · Flask · FastAPI |
+| Data | MongoDB · MySQL · SQLite · Firebase · SQL query and index optimisation |
+| Infrastructure | Docker · Google Cloud · Linux · On-premises deployments · CI/CD |
+| Languages | JavaScript · SQL · C · C++ · Java |
+| Tools | Git · GitHub · VS Code · Android Studio · WordPress |
 
-## Engineering focus
+## Professional experience
 
-| Domain | What I work on |
-| --- | --- |
-| Full-stack engineering | React interfaces, Node.js services, Express APIs and data modelling |
-| Enterprise workflows | Configurable approvals, task ownership, scheduling and state transitions |
-| Industrial software | Live telemetry, operational dashboards and fleet visibility |
-| AI automation | Applying AI-assisted workflows to real operational processes |
-| Delivery | Containerised applications, cloud deployment and iterative improvements |
+### Application Manager · Gallantt Ispat Limited
 
-## Technology toolkit
+**Sep 2025 – Present** · Gorakhpur, India · Steel manufacturing
 
-**Frontend**
+- Built and launched five internal platforms spanning service desk, vehicle management, booking, asset management and document management.
+- Deployed six AI-based unmanned weighbridges, reducing weighing cycle time by 40% to under 57 seconds.
+- Connected 2,400+ SCADA, PLC and DCS data tags to live dashboards for energy, machine availability and production efficiency.
+- Built real-time GPS tracking for 300+ coal trucks with route deviation, stoppage and quantity-variance alerts.
+- Manage on-premises application deployments, SQL performance and production monitoring.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+### Senior Executive – Software Developer · CP Milk & Food Products
 
-**Backend & data**
+**Sep 2024 – Sep 2025** · Lucknow, India · FMCG
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-343434?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=222222)
+- Promoted from Technical Trainee to Senior Executive in eight months.
+- Built a HoReCa order-automation chatbot and admin portal for hotels, restaurants and cafés.
+- Developed retailer-facing mobile and web ordering experiences with order tracking.
+- Delivered sales analytics dashboards used for territory reviews and target planning.
 
-**Cloud & tools**
+## Selected projects
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+| Project | Stack | What I built |
+| --- | --- | --- |
+| [The Waffle Co](https://thewaffleco.shop) | MERN · Framer Motion | POS and e-commerce with QR coupons, loyalty workflows and admin/cashier dashboards |
+| LeafyVeg | React · Node.js · MongoDB · Firebase | E-commerce administration for catalogue and order management |
+| U-Gyaan | Java · Firebase · SQLite | Student companion Android app with real-time data and offline storage |
+| [InfraAtlas](https://github.com/gauravsingh112/infra-atlas) | HTML · CSS · JavaScript | Interactive AI infrastructure architect study studio |
+| [GitHub Mastery Course](https://github.com/gauravsingh112/github-mastery-course-) | Web development | Interactive learning resource for Git and GitHub |
 
-## Featured work
-
-| Project | Explore |
-| --- | --- |
-| **InfraAtlas** | [Repository](https://github.com/gauravsingh112/infra-atlas) · Interactive AI infrastructure architect study studio with lessons, Q&A and design cases |
-| **GitHub Mastery Course** | [Repository](https://github.com/gauravsingh112/github-mastery-course-) · Free interactive Git and GitHub learning course |
-| **AI Summarizer** | [Frontend](https://github.com/gauravsingh112/AI-Summarizer-frontend) · [Backend](https://github.com/gauravsingh112/AI-Summarizer-backend) |
-
-## How I approach engineering
+## How I build
 
 ~~~mermaid
 flowchart LR
-    A[Understand the workflow] --> B[Design the system]
-    B --> C[Build and integrate]
-    C --> D[Validate with users]
-    D --> E[Measure and improve]
+    A[User workflow] --> B[React interface]
+    B --> C[Node.js / Express API]
+    C --> D[MongoDB or SQL]
+    C --> E[Background processing]
+    D --> F[Operational insights]
+    E --> F
 ~~~
 
-I value maintainable interfaces, clear data models, thoughtful testing and feedback from the people who use the software.
+I pay attention to data models, API contracts, maintainable components, deployment feedback and the day-to-day experience of the people using the product.
 
-## Let's connect
+## Education & learning
 
-I'm open to conversations about software engineering, backend systems, product engineering and industrial automation.
+**B.Tech, Computer Science & Engineering** · Allenhouse Institute of Technology, Kanpur  
+Aug 2020 – Jun 2024
 
-[**Connect on LinkedIn**](https://www.linkedin.com/in/gaurav-singh-035276264/) · [**Send an email**](mailto:gauaravsr1901@gmail.com)
+Selected learning includes Complete Web Development + DevOps (100xDevs), Namaste React, Microsoft 365 Copilot for Professionals and DSA with C/C++.
 
-<div align="center">
-  <br>
-  <sub>Thanks for visiting my profile.</sub>
-</div>
+## Connect
+
+Open to conversations about **full-stack engineering, backend systems, product engineering and industrial automation**.
+
+[LinkedIn](https://www.linkedin.com/in/gaurav-singh-035276264/) · [Email](mailto:gauravsr1901@gmail.com)
