@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" role="img" aria-labelledby="title description">
+  <title id="title">Developer thoughts</title>
+  <desc id="description">An animated collection of original developer jokes. The first thought is: The best part of a good bug report is the part where I can reproduce it.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1726"/><stop offset="1" stop-color="#153d45"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#9dd8e8" stroke-opacity=".08"/></pattern>
+  </defs>
+  <style>
+    .thought{opacity:0;animation:thought 40s linear infinite}
+    .first{opacity:1}
+    @keyframes thought{0%{opacity:0;transform:translateY(5px)}2%,10%{opacity:1;transform:translateY(0)}12.5%,100%{opacity:0;transform:translateY(-5px)}}
+    @media (prefers-reduced-motion:reduce){.thought{animation:none;opacity:0}.first{opacity:1}}
+  </style>
+  <rect width="1200" height="190" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="190" rx="18" fill="url(#grid)"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <circle cx="50" cy="43" r="5" fill="#6ce6c6"/>
+    <text x="65" y="48" font-size="14" font-weight="700" letter-spacing="2" fill="#9cebd9">DEVELOPER THOUGHTS</text>
+    <path d="M48 66h1104" stroke="#548b91" stroke-opacity=".45"/>
+    <text x="47" y="123" font-size="54" fill="#64d9c2">“</text>
+    <g font-size="24" font-weight="600" fill="#e2edf6">
+      <text class="thought first" x="88" y="120" opacity="1" style="animation-delay:0s">The best part of a bug report is the part where I can reproduce it.</text>
+      <text class="thought" x="88" y="120" opacity="0" style="animation-delay:5s">A clean API is a love letter to the next developer.</text>
+      <text class="thought" x="88" y="120" opacity="0" style="animation-delay:10s">My code works locally. My coffee works globally.</text>
+      <text class="thought" x="88" y="120" opacity="0" style="animation-delay:15s">Naming things is easy until the second version arrives.</text>
+      <text class="thought" x="88" y="120" opacity="0" style="animation-delay:20s">A dashboard is a meeting that learned to refresh itself.</text>
+      <text class="thought" x="88" y="120" opacity="0" style="animation-delay:25s">Every quick fix deserves a thoughtful follow-up.</text>
+      <text class="thought" x="88" y="120" opacity="0" style="animation-delay:30s">The best feature is the one users never have to think about.</text>
+      <text class="thought" x="88" y="120" opacity="0" style="animation-delay:35s">Full stack means the bug can be anywhere. Excellent variety.</text>
+    </g>
+    <text x="88" y="158" font-family="Consolas,monospace" font-size="13" fill="#88a9bb">A little humour from the development desk</text>
+  </g>
+</svg>

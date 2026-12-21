@@ -67,3 +67,7 @@ I pay attention to data models, API contracts, maintainable components, deployme
 Open to conversations about **full-stack engineering, backend systems, product engineering and industrial automation**.
 
 [LinkedIn](https://www.linkedin.com/in/gaurav-singh-035276264/) · [X](https://x.com/_iamgsr_) · [Email](mailto:gauravsr1901@gmail.com)
+
+## Developer humour
+
+![Rotating developer thoughts](./developer-thoughts.svg)
