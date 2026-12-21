@@ -1,192 +1,92 @@
 <div align="center">
-  
-# 👋 Hey there, I'm Gaurav Singh
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=MERN+Stack+Developer+%F0%9F%9A%80;Full+Stack+Engineer+%F0%9F%92%BB;Building+Scalable+Web+Apps+%F0%9F%8C%90;MongoDB+%7C+Express+%7C+React+%7C+Node.js" alt="Typing SVG" />
-
+  <img src="./profile-banner.svg" alt="Gaurav Singh · Software Engineer" width="100%">
+  <p>
+    <a href="https://www.linkedin.com/in/gaurav-singh-035276264/">LinkedIn</a> ·
+    <a href="mailto:gauaravsr1901@gmail.com">Email</a> ·
+    <a href="https://github.com/gauravsingh112?tab=repositories">Repositories</a>
+  </p>
 </div>
 
-<img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
+## About me
 
-### 🚀 About Me
+I'm **Gaurav Singh**, a software engineer building enterprise applications, AI-assisted automation and industrial software.
 
-- 💼 **Full Stack Web Developer** specializing in **MERN Stack**
-- 🔭 Building **scalable web applications** with modern technologies
-- 🌱 Constantly exploring **advanced React patterns** and **Node.js optimization**
-- 💡 Passionate about **clean code**, **REST APIs**, and **responsive design**
-- 🎯 Focused on creating **seamless user experiences**
-- ⚡ Fun fact: **I turn ideas into full-stack reality**
+My work spans the full delivery cycle, from understanding operational workflows and designing APIs to shipping applications, monitoring production behaviour and improving adoption. I enjoy connecting practical business needs with clean architecture and reliable software.
 
-<br clear="right"/>
+I work across the **MERN stack**, SQL, Docker and Google Cloud, with a growing focus on AI automation and systems design.
 
----
+## Selected impact
 
-## 🛠️ MERN Stack & Technologies
+| Area | Work shipped |
+| --- | --- |
+| AI automation | **6** AI-based unmanned systems in production, reducing processing time by **40%** |
+| Enterprise platforms | **5** internal platforms built from scratch, serving **1,000+** daily active users |
+| Industrial analytics | Real-time pipeline ingesting **2,400+** industrial control tags into live dashboards |
+| Fleet operations | GPS tracking for **300+** vehicles with deviation and quantity variance alerts |
+
+## Engineering focus
+
+| Domain | What I work on |
+| --- | --- |
+| Full-stack engineering | React interfaces, Node.js services, Express APIs and data modelling |
+| Enterprise workflows | Configurable approvals, task ownership, scheduling and state transitions |
+| Industrial software | Live telemetry, operational dashboards and fleet visibility |
+| AI automation | Applying AI-assisted workflows to real operational processes |
+| Delivery | Containerised applications, cloud deployment and iterative improvements |
+
+## Technology toolkit
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+
+**Backend & data**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-343434?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=222222)
+
+**Cloud & tools**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+## Featured work
+
+| Project | Explore |
+| --- | --- |
+| **InfraAtlas** | [Repository](https://github.com/gauravsingh112/infra-atlas) · Interactive AI infrastructure architect study studio with lessons, Q&A and design cases |
+| **GitHub Mastery Course** | [Repository](https://github.com/gauravsingh112/github-mastery-course-) · Free interactive Git and GitHub learning course |
+| **AI Summarizer** | [Frontend](https://github.com/gauravsingh112/AI-Summarizer-frontend) · [Backend](https://github.com/gauravsingh112/AI-Summarizer-backend) |
+
+## How I approach engineering
+
+~~~mermaid
+flowchart LR
+    A[Understand the workflow] --> B[Design the system]
+    B --> C[Build and integrate]
+    C --> D[Validate with users]
+    D --> E[Measure and improve]
+~~~
+
+I value maintainable interfaces, clear data models, thoughtful testing and feedback from the people who use the software.
+
+## Let's connect
+
+I'm open to conversations about software engineering, backend systems, product engineering and industrial automation.
+
+[**Connect on LinkedIn**](https://www.linkedin.com/in/gaurav-singh-035276264/) · [**Send an email**](mailto:gauaravsr1901@gmail.com)
 
 <div align="center">
-
-### 🎨 Frontend Development
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-
-### ⚙️ Backend Development
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-
-### 🔧 Tools & Technologies
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-
-</div>
-
----
-
-
-
-
-  
-
-
-</div>
-
-<div align="center">
-  
-![](https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=react&no-frame=false&no-bg=false&margin-w=4&row=1)
-
-</div>
-
----
-
-## 🎯 MERN Stack Expertise
-
-```javascript
-const gauravSingh = {
-    title: "Full Stack Web Developer",
-    specialization: "MERN Stack",
-    
-    frontend: {
-        library: "React.js",
-        stateManagement: ["Redux", "Context API", "Redux Toolkit"],
-        styling: ["TailwindCSS", "CSS3", "Bootstrap", "Styled Components"],
-        tools: ["React Router", "Axios", "React Hooks"]
-    },
-    
-    backend: {
-        runtime: "Node.js",
-        framework: "Express.js",
-        authentication: ["JWT", "Passport.js", "OAuth"],
-        apiDesign: ["RESTful APIs", "MVC Architecture"]
-    },
-    
-    database: {
-        primary: "MongoDB",
-        orm: "Mongoose",
-        features: ["Aggregation", "Indexing", "Schema Design"]
-    },
-    
-    devOps: ["Git", "GitHub", "Vercel", "Netlify", "Render"],
-    
-    currentGoal: "Building production-ready full-stack applications",
-    workingOn: "Optimizing MERN apps for performance and scalability"
-};
-```
-
----
-
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### 🔨 What I Build with MERN:
-**E-commerce Platforms** • **Social Media Apps** • **Authentication Systems** • **Real-time Chat Apps** • **Dashboard Applications** • **RESTful APIs** • **Content Management Systems**
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-  
-[![Gaurav's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=gauravsingh112&theme=react-dark&hide_border=false&border_radius=10)](https://github.com/YOUR_GITHUB_USERNAME)
-
-</div>
-
----
-
-## 🔥 My Development Workflow
-
-<div align="center">
-
-```mermaid
-graph LR
-    A[Plan & Design] --> B[MongoDB Schema]
-    B --> C[Express API Routes]
-    C --> D[React Components]
-    D --> E[Node.js Backend]
-    E --> F[Testing & Deployment]
-    F --> G[Optimization]
-```
-
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gaurav-singh-035276264/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/_iamgsr_)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gauaravsr1901@gmail.com)
-
-<br/>
-
-**💬 Let's collaborate on MERN stack projects!**
-
-</div>
-
----
-
-<div align="center">
-
-### 💭 Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=react)
-
-### 😂 Developer Humor
-
-<img src="https://randommeme-five.vercel.app/" alt="Random Meme" height="400">
-
-
----
-
-### ⚡ "Code is like humor. When you have to explain it, it's bad." – Cory House
-
-### ✨ Show some ❤️ by starring repositories you find interesting!
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf1/bottom_header.svg" />
-
-![Profile Views](https://komarev.com/ghpvc/?username=gauravsingh112&color=0e75b6&style=for-the-badge)
-
-**Thanks for visiting! Happy Coding! 🚀**
-
+  <br>
+  <sub>Thanks for visiting my profile.</sub>
 </div>

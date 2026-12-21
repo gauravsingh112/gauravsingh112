@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" role="img" aria-labelledby="title description">
+  <title id="title">Gaurav Singh · Software Engineer</title>
+  <desc id="description">A dark developer portfolio banner with an abstract layered system diagram.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101b2b"/>
+      <stop offset=".6" stop-color="#172b43"/>
+      <stop offset="1" stop-color="#143f4d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#5de4d3"/>
+      <stop offset="1" stop-color="#4a8de7"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a9d7ef" stroke-opacity=".09"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="350" rx="22" fill="url(#background)"/>
+  <rect width="1200" height="350" rx="22" fill="url(#grid)"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <rect x="54" y="43" width="216" height="30" rx="15" fill="#1b3947" stroke="#4c8e98"/>
+    <circle cx="72" cy="58" r="4" fill="#67e5c5"/>
+    <text x="84" y="63" fill="#94e9dc" font-size="13" font-weight="700" letter-spacing="1.5">ENGINEERING PROFILE</text>
+    <text x="51" y="153" fill="#ffffff" font-size="76" font-weight="700" letter-spacing="-3">Gaurav Singh</text>
+    <text x="55" y="199" fill="#8de7da" font-size="27" font-weight="600">Software Engineer</text>
+    <text x="55" y="239" fill="#c2d2e3" font-size="20">Enterprise systems · AI automation · Full-stack development</text>
+    <path d="M55 275h570" stroke="#7bb3c3" stroke-opacity=".4"/>
+    <text x="55" y="307" fill="#96b1c8" font-size="13" font-weight="700" letter-spacing="2">BUILD  /  SHIP  /  IMPROVE</text>
+  </g>
+  <g transform="translate(803 32)" fill="none" stroke="#7ed9d3" stroke-width="1.5">
+    <ellipse cx="177" cy="151" rx="159" ry="89" transform="rotate(-22 177 151)" opacity=".3"/>
+    <ellipse cx="177" cy="151" rx="140" ry="71" transform="rotate(-22 177 151)" opacity=".22"/>
+    <path d="m36 211 139-74 139 70-139 77z" fill="#204458"/>
+    <path d="m36 211 139 73v12L36 223z" fill="#142d40"/>
+    <path d="m175 284 139-77v12l-139 77z" fill="#246074"/>
+    <path d="m36 165 139-74 139 70-139 77z" fill="#2d6175"/>
+    <path d="m36 165 139 73v12L36 177z" fill="#194258"/>
+    <path d="m175 238 139-77v12l-139 77z" fill="#337587"/>
+    <path d="m36 119 139-74 139 70-139 77z" fill="url(#accent)"/>
+    <path d="m36 119 139 73v12L36 131z" fill="#286176"/>
+    <path d="m175 192 139-77v12l-139 77z" fill="#408996"/>
+    <path d="m91 119 84-45 84 42-84 46z" fill="#1c596c"/>
+    <path d="m118 119 57-30 57 28-57 31z" fill="#79dfd1"/>
+    <path d="m144 118 31-16 31 15-31 17z" fill="#c3fff0"/>
+    <g fill="#a8ffeb" stroke="none">
+      <circle cx="18" cy="92" r="3"/><circle cx="319" cy="76" r="3"/><circle cx="323" cy="235" r="3"/>
+    </g>
+    <path d="M18 92h22l17 13m262-29h-21l-16 17m41 142h-20l-16-12" opacity=".7"/>
+  </g>
+</svg>
