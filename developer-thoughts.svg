@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" role="img" aria-labelledby="title description">
-  <title id="title">Developer thoughts</title>
+  <title id="title">Engineering notes</title>
   <desc id="description">An animated collection of original developer jokes. The first thought is: The best part of a good bug report is the part where I can reproduce it.</desc>
   <defs>
     <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1726"/><stop offset="1" stop-color="#153d45"/></linearGradient>
@@ -15,7 +15,7 @@
   <rect width="1200" height="190" rx="18" fill="url(#grid)"/>
   <g font-family="Segoe UI,Arial,sans-serif">
     <circle cx="50" cy="43" r="5" fill="#6ce6c6"/>
-    <text x="65" y="48" font-size="14" font-weight="700" letter-spacing="2" fill="#9cebd9">DEVELOPER THOUGHTS</text>
+    <text x="65" y="48" font-size="14" font-weight="700" letter-spacing="2" fill="#9cebd9">ENGINEERING NOTES</text>
     <path d="M48 66h1104" stroke="#548b91" stroke-opacity=".45"/>
     <text x="47" y="123" font-size="54" fill="#64d9c2">“</text>
     <g font-size="24" font-weight="600" fill="#e2edf6">
@@ -28,6 +28,6 @@
       <text class="thought" x="88" y="120" opacity="0" style="animation-delay:30s">The best feature is the one users never have to think about.</text>
       <text class="thought" x="88" y="120" opacity="0" style="animation-delay:35s">Full stack means the bug can be anywhere. Excellent variety.</text>
     </g>
-    <text x="88" y="158" font-family="Consolas,monospace" font-size="13" fill="#88a9bb">A little humour from the development desk</text>
+    <text x="88" y="158" font-family="Consolas,monospace" font-size="13" fill="#88a9bb">Notes from the engineering desk</text>
   </g>
 </svg>

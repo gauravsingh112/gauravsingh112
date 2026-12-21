@@ -68,6 +68,27 @@ Open to conversations about **full-stack engineering, backend systems, product e
 
 [LinkedIn](https://www.linkedin.com/in/gaurav-singh-035276264/) · [X](https://x.com/_iamgsr_) · [Email](mailto:gauravsr1901@gmail.com)
 
-## Developer humour
+## Engineering notes
 
 ![Rotating developer thoughts](./developer-thoughts.svg)
+
+## Developer news briefing
+
+<div align="center">
+  <img src="./news/briefing-banner.svg" alt="Engineering Briefing — five stories for developers" width="100%">
+</div>
+
+**Edition · 22 December 2026** · Five stories from recent community discussions, selected for practical engineering relevance.
+
+| Focus | Story | Why read it |
+| --- | --- | --- |
+| Web platform | [Working on Servo and improving the web platform](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/) | Follow independent browser engine development. |
+| JavaScript | [Bun 1.5](https://bun.com/blog/bun-v1.5) | Explore runtime and TypeScript tooling changes. |
+| AI engineering | [OpenAI Voyager](https://openai.com/index/voyager/) | Evaluate early results for AI-assisted engineering. |
+| Data systems | [Luxir](https://luxir.org/) | Compare full-text and vector search approaches. |
+| Open source | [New features in Linux Mint 27](https://www.linuxmint.com/rel_adrien_whatsnew.php) | Review changes in the desktop environment. |
+
+The [interactive briefing](https://gauravsingh112.github.io/gauravsingh112/news/) refreshes its five-story shortlist from public Hacker News discussions. It includes source links, sharing and community replies. Likes and saved notes in the reader stay on your device. Shared discussion and voting are available on Hacker News.
+
+The table is a dated snapshot. The reader checks the past 48 hours when opened and retains a saved edition if the feed is unavailable.
+

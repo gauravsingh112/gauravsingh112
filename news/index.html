@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A daily briefing of useful software engineering stories, curated from public community discussions.">
+  <meta name="theme-color" content="#0a1421">
+  <title>Engineering Briefing · Gaurav Singh</title>
+  <link rel="stylesheet" href="./briefing.css">
+  <script defer src="./edition.js"></script>
+  <script defer src="./briefing.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="https://github.com/gauravsingh112" aria-label="Gaurav Singh on GitHub"><span class="brand-icon">GS</span><span>Gaurav Singh <small>Engineering desk</small></span></a>
+    <a class="profile-link" href="https://github.com/gauravsingh112">GitHub profile ↗</a>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="heading">
+      <div class="eyebrow"><span class="pulse"></span> ENGINEERING BRIEFING</div>
+      <h1 id="heading">The developer desk<span>.</span></h1>
+      <p>Five useful stories for people who build software. Explore the source, save a favourite and join the conversation.</p>
+      <div class="edition"><span id="edition-date">Daily edition</span><span class="divider">/</span><span id="feed-status" role="status">Loading latest stories</span><button id="refresh" type="button">↻ Refresh</button></div>
+    </section>
+    <section aria-labelledby="stories-heading">
+      <div class="section-title"><div><span class="kicker">01 / BRIEFING</span><h2 id="stories-heading">Top five stories</h2></div><span class="source">Source · Hacker News</span></div>
+      <div id="stories" class="stories"></div>
+    </section>
+    <section class="discussion" aria-labelledby="discussion-heading">
+      <div class="section-title"><div><span class="kicker">02 / COMMUNITY</span><h2 id="discussion-heading">Discussion desk</h2></div></div>
+      <p class="muted">Choose a story to add a note on this device. For a shared conversation, open its Hacker News discussion.</p>
+      <label for="story-select">Story</label>
+      <select id="story-select"></select>
+      <div id="comments" class="comments"></div>
+      <form id="comment-form">
+        <label for="comment-input">Your note</label>
+        <textarea id="comment-input" maxlength="500" required placeholder="Add a practical observation or question…"></textarea>
+        <button type="submit" class="primary">Save note on this device</button>
+        <a id="shared-discussion" target="_blank" rel="noopener noreferrer">Join shared discussion ↗</a>
+      </form>
+      <p class="fine">Example comments are prompts written for this reader. Your saved notes and likes stay in this browser.</p>
+    </section>
+  </main>
+  <footer>Built by <a href="https://github.com/gauravsingh112">Gaurav Singh</a> · Public stories via <a href="https://hn.algolia.com/api">Hacker News Search</a></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering briefing</title>
+  <desc id="desc">A developer news desk with five stories from the engineering community.</desc>
+  <defs>
+    <linearGradient id="bg"><stop stop-color="#101d2d"/><stop offset="1" stop-color="#16434b"/></linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#a3d9e4" stroke-opacity=".09"/></pattern>
+  </defs>
+  <rect width="1200" height="150" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="150" rx="16" fill="url(#grid)"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <circle cx="40" cy="35" r="5" fill="#6ee7c4"/>
+    <text x="55" y="40" fill="#9cebd9" font-size="14" font-weight="700" letter-spacing="2">ENGINEERING BRIEFING</text>
+    <text x="38" y="91" fill="#e8f2fa" font-size="34" font-weight="700">The developer desk</text>
+    <text x="40" y="120" fill="#a0b5c5" font-size="16">Five stories for people who build software</text>
+  </g>
+  <g transform="translate(1000 29)" fill="none" stroke="#6ee7c4" stroke-width="2" opacity=".85">
+    <rect width="150" height="92" rx="10"/><path d="M0 22h150M19 42l-10 10 10 10m25-20 10 10-10 10m17 9h58m-58 10h42"/>
+    <circle cx="12" cy="11" r="2"/><circle cx="22" cy="11" r="2"/><circle cx="32" cy="11" r="2"/>
+  </g>
+</svg>
