@@ -99,7 +99,6 @@
     const story = state.stories.find(s => String(s.id) === String(id));
     if (!story) return;
     state.selected = story.id;
-    $('email-story').value = story.title + ' — ' + story.url;
     $('shared-discussion').href = hn(story.id);
     const token = ++state.request;
     const root = $('comments'); root.replaceChildren(el('p', 'muted', 'Loading community replies…'));
@@ -153,7 +152,8 @@
     } finally { button.disabled = false; }
   }
   $('story-select').addEventListener('change', e => selectStory(e.target.value));
-  $('save-note').addEventListener('click', () => {
+  $('comment-form').addEventListener('submit', e => {
+    e.preventDefault();
     const input = $('comment-input'); const note = input.value.trim();
     if (!note) { input.focus(); toast('Write a comment first.'); return; }
     if (!note || !state.selected) return;
@@ -161,16 +161,6 @@
     state.notes[state.selected] = [note, ...previous].slice(0, 3);
     if (save()) { input.value = ''; toast('Note saved on this device.'); selectStory(state.selected); }
   });
-  const starters = {
-    appreciation: 'Hi Gaurav, I enjoyed exploring your Developer Desk. I especially liked the way you bring engineering stories together. Thanks for sharing your work!',
-    collaboration: 'Hi Gaurav, I came across your Developer Desk and enjoyed your full-stack work. I would love to connect about a possible collaboration. Here is what I have in mind:\n\n',
-    feedback: 'Hi Gaurav, thanks for sharing the Developer Desk. I have a suggestion that might make it even more useful:\n\n'
-  };
-  document.querySelectorAll('[data-message]').forEach(button => button.addEventListener('click', () => {
-    $('feedback-message').value = starters[button.dataset.message];
-    document.querySelectorAll('[data-message]').forEach(b => b.setAttribute('aria-pressed', String(b === button)));
-    $('feedback-message').focus();
-  }));
   $('refresh').addEventListener('click', refresh);
   $('edition-date').textContent = 'Edition · ' + window.BRIEFING_EDITION.date;
   renderStories(); refresh();
