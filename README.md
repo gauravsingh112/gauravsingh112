@@ -40,6 +40,7 @@ My recent work includes multi-department platforms, AI-enabled weighbridges, liv
 
 | Project | Stack | What I built |
 | --- | --- | --- |
+| IT/OT & SCADA Integration | SCADA · PLC · DCS · Live dashboards | Integrated 2,400+ live industrial data tags into dashboards for energy, machine availability and production efficiency |
 | [The Waffle Co](https://thewaffleco.shop) | MERN · Framer Motion | POS and e-commerce with QR coupons, loyalty workflows and admin/cashier dashboards |
 | LeafyVeg | React · Node.js · MongoDB · Firebase | E-commerce administration for catalogue and order management |
 | U-Gyaan | Java · Firebase · SQLite | Student companion Android app with real-time data and offline storage |
