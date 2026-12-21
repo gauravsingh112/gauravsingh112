@@ -36,27 +36,6 @@ My recent work includes multi-department platforms, AI-enabled weighbridges, liv
 | Languages | JavaScript · SQL · C · C++ · Java |
 | Tools | Git · GitHub · VS Code · Android Studio · WordPress |
 
-## Professional experience
-
-### Application Manager · Gallantt Ispat Limited
-
-**Sep 2025 – Present** · Gorakhpur, India · Steel manufacturing
-
-- Built and launched five internal platforms spanning service desk, vehicle management, booking, asset management and document management.
-- Deployed six AI-based unmanned weighbridges, reducing weighing cycle time by 40% to under 57 seconds.
-- Connected 2,400+ SCADA, PLC and DCS data tags to live dashboards for energy, machine availability and production efficiency.
-- Built real-time GPS tracking for 300+ coal trucks with route deviation, stoppage and quantity-variance alerts.
-- Manage on-premises application deployments, SQL performance and production monitoring.
-
-### Senior Executive – Software Developer · CP Milk & Food Products
-
-**Sep 2024 – Sep 2025** · Lucknow, India · FMCG
-
-- Promoted from Technical Trainee to Senior Executive in eight months.
-- Built a HoReCa order-automation chatbot and admin portal for hotels, restaurants and cafés.
-- Developed retailer-facing mobile and web ordering experiences with order tracking.
-- Delivered sales analytics dashboards used for territory reviews and target planning.
-
 ## Selected projects
 
 | Project | Stack | What I built |
