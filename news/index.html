@@ -5,15 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A daily briefing of useful software engineering stories, curated from public community discussions.">
   <meta name="theme-color" content="#0a1421">
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('desk-theme') || 'tide'; } catch (_) { document.documentElement.dataset.theme = 'tide'; }</script>
   <title>Engineering Briefing · Gaurav Singh</title>
   <link rel="stylesheet" href="./briefing.css">
+  <link rel="stylesheet" href="./themes.css">
   <script defer src="./edition.js"></script>
   <script defer src="./briefing.js"></script>
+  <script defer src="./themes.js"></script>
 </head>
 <body>
   <header class="masthead">
     <a class="brand" href="https://github.com/gauravsingh112" aria-label="Gaurav Singh on GitHub"><span class="brand-icon">GS</span><span>Gaurav Singh <small>Engineering desk</small></span></a>
-    <a class="profile-link" href="https://github.com/gauravsingh112">GitHub profile ↗</a>
+    <div class="header-actions">
+      <a class="profile-link" href="https://github.com/gauravsingh112">GitHub profile ↗</a>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Change colour theme"><span class="theme-icon" aria-hidden="true">◐</span><span id="theme-name">Midnight tide</span></button>
+    </div>
   </header>
   <main>
     <section class="hero" aria-labelledby="heading">
@@ -41,7 +47,18 @@
       <p class="fine">Example comments are prompts written for this reader. Your saved notes and likes stay in this browser.</p>
     </section>
   </main>
-  <footer>Built by <a href="https://github.com/gauravsingh112">Gaurav Singh</a> · Public stories via <a href="https://hn.algolia.com/api">Hacker News Search</a></footer>
+  <footer>
+    <div class="footer-inner">
+      <div><span class="kicker">ENGINEERING DESK</span><p>Built by <a href="https://github.com/gauravsingh112">Gaurav Singh</a></p></div>
+      <nav class="social-links" aria-label="Gaurav's social profiles">
+        <a href="https://github.com/gauravsingh112">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/gaurav-singh-035276264/">LinkedIn ↗</a>
+        <a href="https://x.com/_iamgsr_">X ↗</a>
+        <a href="mailto:gauravsr1901@gmail.com">Email ↗</a>
+      </nav>
+    </div>
+    <p class="fine">Public stories via <a href="https://hn.algolia.com/api">Hacker News Search</a></p>
+  </footer>
   <div id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
