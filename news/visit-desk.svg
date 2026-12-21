@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc">
+  <title id="title">Open the Developer Desk</title>
+  <desc id="desc">Visit the live engineering news reader for five useful stories and community discussion.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#112033"/><stop offset=".55" stop-color="#183d47"/><stop offset="1" stop-color="#254657"/></linearGradient>
+    <linearGradient id="shine"><stop stop-color="#a0f4dc" stop-opacity="0"/><stop offset=".5" stop-color="#a0f4dc" stop-opacity=".13"/><stop offset="1" stop-color="#a0f4dc" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b3e2e4" stroke-opacity=".09"/></pattern>
+    <clipPath id="frame"><rect width="1200" height="150" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .sweep{animation:sweep 9s ease-in-out infinite}
+    .signal{animation:signal 4s ease-in-out infinite;transform-origin:44px 38px}
+    .arrow{animation:arrow 4s ease-in-out infinite}
+    @keyframes sweep{0%,20%{transform:translateX(-350px)}75%,100%{transform:translateX(1250px)}}
+    @keyframes signal{0%,100%{opacity:.45}50%{opacity:1}}
+    @keyframes arrow{0%,65%,100%{transform:translateX(0)}80%{transform:translateX(5px)}}
+    @media(prefers-reduced-motion:reduce){.sweep,.signal,.arrow{animation:none}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="150" fill="url(#bg)"/>
+    <rect width="1200" height="150" fill="url(#grid)"/>
+    <rect class="sweep" x="0" y="0" width="300" height="150" fill="url(#shine)" opacity=".65"/>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <circle class="signal" cx="44" cy="38" r="5" fill="#74e8c5"/>
+      <text x="58" y="43" font-size="14" font-weight="700" letter-spacing="2" fill="#a5edda">LIVE DEVELOPER DESK</text>
+      <text x="38" y="91" font-size="36" font-weight="700" fill="#edf7fb">Explore today’s engineering briefing</text>
+      <text x="40" y="121" font-size="17" fill="#b8d0d8">Five stories · Community replies · Reading themes</text>
+      <rect x="925" y="47" width="233" height="56" rx="28" fill="#8be4c8"/>
+      <text x="952" y="82" font-size="20" font-weight="700" fill="#102b27">Open desk</text>
+      <path class="arrow" d="M1103 75h26m-10-10 10 10-10 10" fill="none" stroke="#102b27" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

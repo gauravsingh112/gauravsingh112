@@ -8,6 +8,13 @@
   </p>
 </div>
 
+<div align="center">
+  <a href="https://gauravsingh112.github.io/gauravsingh112/news/">
+    <img src="./news/visit-desk.svg" alt="Visit the live Developer Desk for daily engineering stories" width="100%">
+  </a>
+  <p><a href="https://gauravsingh112.github.io/gauravsingh112/news/">Open the Developer Desk ↗</a></p>
+</div>
+
 ## About me
 
 I'm **Gaurav Singh**, a Full Stack Engineer building production applications for enterprise operations, industrial automation and customer-facing products.
@@ -88,7 +95,7 @@ Open to conversations about **full-stack engineering, backend systems, product e
 | Data systems | [Luxir](https://luxir.org/) | Compare full-text and vector search approaches. |
 | Open source | [New features in Linux Mint 27](https://www.linuxmint.com/rel_adrien_whatsnew.php) | Review changes in the desktop environment. |
 
-The [interactive briefing](https://gauravsingh112.github.io/gauravsingh112/news/) refreshes its five-story shortlist from public Hacker News discussions. It includes source links, sharing and community replies. Likes and saved notes in the reader stay on your device. Shared discussion and voting are available on Hacker News.
+Open the [Developer Desk](https://gauravsingh112.github.io/gauravsingh112/news/) at [https://gauravsingh112.github.io/gauravsingh112/news/](https://gauravsingh112.github.io/gauravsingh112/news/) for the latest five-story shortlist, source links, sharing and community replies. Likes and saved notes in the reader stay on your device. Shared discussion and voting are available on Hacker News.
 
 The table is a dated snapshot. The reader checks the past 48 hours when opened and retains a saved edition if the feed is unavailable.
 
