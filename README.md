@@ -60,13 +60,6 @@ flowchart LR
 
 I pay attention to data models, API contracts, maintainable components, deployment feedback and the day-to-day experience of the people using the product.
 
-## Education & learning
-
-**B.Tech, Computer Science & Engineering** · Allenhouse Institute of Technology, Kanpur  
-Aug 2020 – Jun 2024
-
-Selected learning includes Complete Web Development + DevOps (100xDevs), Namaste React, Microsoft 365 Copilot for Professionals and DSA with C/C++.
-
 ## Connect
 
 Open to conversations about **full-stack engineering, backend systems, product engineering and industrial automation**.
