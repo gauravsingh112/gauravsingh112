@@ -47,6 +47,10 @@ select,textarea {background:var(--input)}
 .footer-inner p {margin:4px 0}
 .social-links a {border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:var(--panel)}
 .social-links a:hover {border-color:var(--accent);text-decoration:none}
+.social-links a {display:inline-flex;align-items:center;gap:7px}
+.brand-mark {display:block;flex:none;background:#fff;border-radius:4px;object-fit:contain}
+.brand-mark.round {border-radius:50%;padding:3px}
+.brand-mark.gmail {padding:2px}
 .theme-ripple {position:fixed;z-index:20;pointer-events:none;width:70vmax;height:70vmax;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--accent) 24%,transparent),transparent 65%);transform:translate(-50%,-50%);animation:theme-ripple .55s ease-out forwards}
 @keyframes theme-turn {to {transform:rotate(180deg)}}
 @keyframes theme-ripple {from {opacity:.9;scale:.1} to {opacity:0;scale:1.8}}
