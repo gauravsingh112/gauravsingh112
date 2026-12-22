@@ -80,23 +80,14 @@ Open to conversations about **full-stack engineering, backend systems, product e
 
 ![Rotating developer thoughts](./developer-thoughts.svg)
 
-## Developer news briefing
+## Developer Desk
 
 <div align="center">
-  <img src="./news/briefing-banner.svg" alt="Engineering Briefing — five stories for developers" width="100%">
+  <a href="https://gauravsingh112.github.io/gauravsingh112/news/">
+    <img src="./news/briefing-banner.svg" alt="Open the live Developer Desk" width="100%">
+  </a>
 </div>
 
-**Edition · 22 December 2026** · Five stories from recent community discussions, selected for practical engineering relevance.
+A live engineering news reader with five recent stories across JavaScript, web platforms, data systems, AI engineering and open source. Explore source links, share stories, read Hacker News replies, save private notes and switch between four reading themes.
 
-| Focus | Story | Why read it |
-| --- | --- | --- |
-| Web platform | [Working on Servo and improving the web platform](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/) | Follow independent browser engine development. |
-| JavaScript | [Bun 1.5](https://bun.com/blog/bun-v1.5) | Explore runtime and TypeScript tooling changes. |
-| AI engineering | [OpenAI Voyager](https://openai.com/index/voyager/) | Evaluate early results for AI-assisted engineering. |
-| Data systems | [Luxir](https://luxir.org/) | Compare full-text and vector search approaches. |
-| Open source | [New features in Linux Mint 27](https://www.linuxmint.com/rel_adrien_whatsnew.php) | Review changes in the desktop environment. |
-
-Open the [Developer Desk](https://gauravsingh112.github.io/gauravsingh112/news/) at [https://gauravsingh112.github.io/gauravsingh112/news/](https://gauravsingh112.github.io/gauravsingh112/news/) for the latest five-story shortlist, source links, sharing and community replies. Likes and saved notes in the reader stay on your device. Shared discussion and voting are available on Hacker News.
-
-The table is a dated snapshot. The reader checks the past 48 hours when opened and retains a saved edition if the feed is unavailable.
-
+[Open the Developer Desk ↗](https://gauravsingh112.github.io/gauravsingh112/news/)
